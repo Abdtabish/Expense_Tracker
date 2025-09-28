@@ -80,19 +80,10 @@ Expense_Tracking/
 │   ├── add_update_tab.py              # Code for the "Add/Update Expense" tab
 │   ├── analytics_category.py          # Code for the "View Analytics by Category" tab
 │   ├── analytics_month.py             # Code for the "View Analytics by Month" tab
-│   ├── debugging.py                   # Code made for debugging and integratoin purpose
+│                      
 │
-├── database/                          # Folder for database-related scripts and configurations
-│   ├── init_db.sql                    # SQL script to initialize the database and create tables
-│   ├── db_config.py                   # Database connection configuration
-│   └── migrations/                    # Folder for database migration scripts
-│       ├── 001_create_expenses_table.sql
-│       └── 002_add_indexes.sql
 │
 ├── tests/                             # Root-level folder for integration tests
-│   ├── __init__.py                    # Marks the folder as a Python package
-│   └── backend/                       # Folder for database migration scripts
-│       ├── test_db_helper.sql         # Tests database helper functions for fetching and summarizing expense data.
 │
 │
 ├── requirements.txt                   # Python dependencies for the project
@@ -130,3 +121,4 @@ For any questions or support, reach out to:
 ## Disclaimer
 
 This project was inspired by the **Codebasics DSAI Bootcamp**. It is not entirely my original work but has been extended and customized for additional functionality.
+
