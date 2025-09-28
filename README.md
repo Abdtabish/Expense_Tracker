@@ -115,10 +115,10 @@ For major changes, open an issue first to discuss proposed modifications.
 
 For any questions or support, reach out to:
 
-- **Email**: mehulligade12@gmail.com
-- **GitHub Issues**: [Issue Tracker](https://github.com/mehulcode12/codebasics_expense_tracking_with_sqlServer_Logging_Streamlit_pyDantic_Streamlit/issues)
+- **Email**: siddiquitabish321@gmail.com
 
 ## Disclaimer
 
 This project was inspired by the **Codebasics DSAI Bootcamp**. It is not entirely my original work but has been extended and customized for additional functionality.
+
 
