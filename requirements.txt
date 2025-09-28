@@ -1,0 +1,6 @@
+﻿fastapi==0.115.12
+uvicorn==0.34.0
+streamlit==1.44.1
+pydantic==2.8.2
+mysql-connector-python==9.2.0
+requests==2.31.0
